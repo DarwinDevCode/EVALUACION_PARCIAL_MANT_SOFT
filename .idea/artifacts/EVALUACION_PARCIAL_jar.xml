@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="EVALUACION PARCIAL:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/EVALUACION_PARCIAL_jar</output-path>
+    <root id="archive" name="EVALUACION PARCIAL.jar">
+      <element id="module-output" name="EVALUACION PARCIAL" />
+    </root>
+  </artifact>
+</component>
